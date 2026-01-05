@@ -1,0 +1,153 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+figure,
+p,
+ol,
+ul {
+  margin: 0;
+}
+
+ol[role='list'],
+ul[role='list'] {
+  list-style: none;
+  padding-inline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-size: inherit;
+  font-weight: inherit;
+  text-transform: uppercase;
+  color: var(--black-color);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+* {
+  padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+:root {
+  --black-color: rgb(41, 41, 41);
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+body {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 500;
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--black-color);
+}
+
+span {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.carousel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 30px;
+}
+
+.carousel__item {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 10px 20px 18px 18px rgba(12, 12, 12, 0.232);
+  text-align: center;
+  margin-top: 30px;
+  padding: 19px;
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, opacity 0.35s ease;
+  background-color: white;
+}
+
+.carousel__item:hover {
+  transform: translateY(-10px) scale(1.05);
+  opacity: 1;
+
+  box-shadow: 0 10px 30px var(--black-color), 0 0 1px var(--black-color);
+}
+
+.inf1,
+.inf2,
+.inf3,
+.inf4,
+.inf5 {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  text-align: center;
+  margin-top: 0;
+  color: #000;
+  padding: 0 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  transition: max-height 0.35s ease, opacity 0.35s ease, margin-top 0.35s ease,
+    padding 0.35s ease;
+}
+
+.inf1.open,
+.inf2.open,
+.inf3.open,
+.inf4.open,
+.inf5.open {
+  max-height: 500px;
+  opacity: 1;
+  margin-top: 20px;
+  padding: 12px 18px;
+}
+
+.down {
+  background-color: var(--black-color);
+  color: white;
+  font-size: 20px;
+  height: 43px;
+  width: 33px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .carousel {
+    grid-template-columns: 1fr;
+  }
+}
+
+.title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+}
+
+.myWorks {
+  margin-top: 50px;
+}
